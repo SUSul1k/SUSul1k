@@ -2,8 +2,8 @@
 
 Пишу на **Python**, **C++** и **Lua**. На Linux использую **CachyOS**.
 
-### Bicyump
+---
 
-Велосипедная 2D-игра на Godot и GDScript. Работаю над физикой езды, прыжками и трассами.
+## Проекты
 
-*В разработке.*
+**[Bicyump](https://github.com/SUSul1k/bicyump)** — 2D-игра про горный велосипед на Godot и GDScript. *В разработке.*
